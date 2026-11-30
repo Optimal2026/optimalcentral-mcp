@@ -1,10 +1,10 @@
 # OptimalCentral MCP server
 
-OptimalCentral is the operating system for your Amazon business. Its remote MCP server lets Claude, ChatGPT, Gemini or any MCP client answer questions from your own OptimalCentral data: sales and traffic, ad alerts, FBA inventory, listing audits, keyword ranks and reimbursement claims.
+OptimalCentral is the operating system for your Amazon business. Its remote MCP server lets Claude, ChatGPT, Gemini or any MCP client answer questions from the listing audits, keyword rank history and search visibility scans OptimalCentral produced for your account.
 
 - **Server URL:** `https://www.optimalcentral.com/mcp` (Streamable HTTP)
 - **Sign-in:** OAuth 2.1 with PKCE and dynamic client registration. Each user signs in with their own OptimalCentral account and sees only their own data.
-- **Tools:** 15. 13 only read data. 2 start new work inside OptimalCentral: a listing audit and a tracked keyword. Nothing changes your Amazon account.
+- **Tools:** 6, all read-only: `list_audits`, `get_audit`, `list_rank_keywords`, `get_rank_history`, `list_visibility_trackers`, `get_visibility`. The server cannot start work, change anything, or reach your Amazon seller or advertising account. Run audits and add keywords on optimalcentral.com; the client reads the results.
 - **Plans:** Brand and Enterprise, or the 14-day free trial (read-only).
 
 ## Add it
