@@ -1,5 +1,7 @@
 # OptimalCentral MCP server
 
+[![OptimalCentral MCP connector](https://glama.ai/mcp/connectors/io.github.Optimal2026/optimalcentral/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Optimal2026/optimalcentral)
+
 OptimalCentral is the operating system for your Amazon business. Its remote MCP server lets Claude, ChatGPT, Gemini or any MCP client answer questions from the listing audits, keyword rank history and search visibility scans OptimalCentral produced for your account.
 
 - **Server URL:** `https://www.optimalcentral.com/mcp` (Streamable HTTP)
